@@ -1,7 +1,7 @@
 :root {
   --color-black: #050505; /* พื้นหลังดำ 90% */
-  --color-accent: #0cbd3e;   /* เขียว */
-  --color-accent-hover: #15d84a; /* เขียวสว่างขึ้นตอน Hover */
+  --color-accent: #1762ff;   /* สีปุ่มฟ้า */
+  --color-accent-hover: #3b7dff; /* ฟ้าสว่างขึ้นตอน Hover */
   --color-white: #f5f5f5; /* ข้อความขาว 2% */
   --font-sans: 'Bai Jamjuree', sans-serif;
 }
@@ -51,8 +51,7 @@ body {
   font-weight: 900;
   margin-bottom: 2rem;
   letter-spacing: -2px;
-  /* เรืองแสงสีเขียวนิดๆ ให้เข้ากับธีม */
-  text-shadow: 0 0 40px rgba(12, 189, 62, 0.4);
+  text-shadow: 0 0 40px rgba(23, 98, 255, 0.4);
   padding: 0 1rem;
 }
 
@@ -78,7 +77,6 @@ body {
   max-width: 100%;
 }
 
-/* เอฟเฟกต์สีเขียวเต็มปุ่มตอน Hover */
 .download-btn::before {
   content: '';
   position: absolute;
@@ -95,7 +93,7 @@ body {
 
 .download-btn:hover {
   border-color: var(--color-accent-hover);
-  box-shadow: 0 0 20px rgba(12, 189, 62, 0.5);
+  box-shadow: 0 0 20px rgba(23, 98, 255, 0.5);
   transform: translateY(-2px);
 }
 
@@ -126,7 +124,7 @@ body {
   border-radius: 12px;
   padding: 1.5rem;
   width: 100%;
-  max-width: 420px; /* ขยายให้กว้างขึ้น กันข้อความล้น */
+  max-width: 420px;
   margin: 0 auto 3rem auto;
   box-shadow: 0 10px 30px rgba(0,0,0,0.5);
   display: flex;
@@ -149,13 +147,13 @@ body {
   top: 0; left: 0;
   height: 100%;
   width: 70%;
-  background: var(--color-white);
+  background: #ffd217;
   opacity: 0.8;
 }
 
 .mockup-bar.short::after {
   width: 45%;
-  background: var(--color-accent);
+  background: #ff3333;
 }
 
 .mockup-boxes {
@@ -170,11 +168,6 @@ body {
   background: rgba(255,255,255,0.05);
   border-radius: 6px;
   border: 1px solid transparent;
-}
-
-.mockup-box.active {
-  background: rgba(12, 189, 62, 0.1);
-  border-color: rgba(12, 189, 62, 0.5);
 }
 
 .mockup-action {
