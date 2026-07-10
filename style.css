@@ -1,7 +1,7 @@
 :root {
   --color-black: #050505; /* พื้นหลังดำ 90% */
-  --color-blue: #00b0ff;   /* ฟ้าสว่าง */
-  --color-blue-hover: #40c4ff; /* ฟ้าสว่างขึ้นตอน Hover */
+  --color-accent: #0cbd3e;   /* เขียว */
+  --color-accent-hover: #15d84a; /* เขียวสว่างขึ้นตอน Hover */
   --color-white: #f5f5f5; /* ข้อความขาว 2% */
   --font-sans: 'Bai Jamjuree', sans-serif;
 }
@@ -51,8 +51,8 @@ body {
   font-weight: 900;
   margin-bottom: 2rem;
   letter-spacing: -2px;
-  /* เรืองแสงสีฟ้านิดๆ ให้เข้ากับธีม */
-  text-shadow: 0 0 40px rgba(0, 176, 255, 0.4);
+  /* เรืองแสงสีเขียวนิดๆ ให้เข้ากับธีม */
+  text-shadow: 0 0 40px rgba(12, 189, 62, 0.4);
   padding: 0 1rem;
 }
 
@@ -60,7 +60,7 @@ body {
 .download-btn {
   background-color: transparent;
   color: var(--color-white);
-  border: 2px solid var(--color-blue);
+  border: 2px solid var(--color-accent);
   text-decoration: none;
   padding: clamp(0.75rem, 2vw, 1rem) clamp(1.5rem, 4vw, 3rem);
   font-size: clamp(1.2rem, 3vw, 1.5rem);
@@ -78,7 +78,7 @@ body {
   max-width: 100%;
 }
 
-/* เอฟเฟกต์สีฟ้าเต็มปุ่มตอน Hover */
+/* เอฟเฟกต์สีเขียวเต็มปุ่มตอน Hover */
 .download-btn::before {
   content: '';
   position: absolute;
@@ -86,7 +86,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: var(--color-blue);
+  background-color: var(--color-accent);
   z-index: -1;
   transform: scaleX(0);
   transform-origin: left;
@@ -94,14 +94,14 @@ body {
 }
 
 .download-btn:hover {
-  border-color: var(--color-blue-hover);
-  box-shadow: 0 0 20px rgba(0, 176, 255, 0.5);
+  border-color: var(--color-accent-hover);
+  box-shadow: 0 0 20px rgba(12, 189, 62, 0.5);
   transform: translateY(-2px);
 }
 
 .download-btn:hover::before {
   transform: scaleX(1);
-  background-color: var(--color-blue-hover);
+  background-color: var(--color-accent-hover);
 }
 
 /* Button Subtext */
@@ -155,7 +155,7 @@ body {
 
 .mockup-bar.short::after {
   width: 45%;
-  background: var(--color-blue);
+  background: var(--color-accent);
 }
 
 .mockup-boxes {
@@ -173,8 +173,8 @@ body {
 }
 
 .mockup-box.active {
-  background: rgba(0, 176, 255, 0.1);
-  border-color: rgba(0, 176, 255, 0.5);
+  background: rgba(12, 189, 62, 0.1);
+  border-color: rgba(12, 189, 62, 0.5);
 }
 
 .mockup-action {
